@@ -44,8 +44,8 @@ These repositories document coursework and practice alongside my larger projects
 
 **Apps:** Dart · Flutter  
 **Games:** Godot · GDScript  
-**Web:** HTML · CSS · JavaScript (learning)  
-**Design:** Aseprite · Photoshop · Adobe Illustrator  
+**Web foundations:** HTML · CSS · JavaScript (learning)  
+**Creative tools:** Aseprite · Photoshop · Adobe Illustrator  
 **Audio:** Lynx · FL Studio
 
 ### `> next_up`

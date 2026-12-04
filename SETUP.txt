@@ -1,0 +1,23 @@
+JOHNYBIGODE PROFILE — FIRST DRAFT
+
+1. Sign in to GitHub and open https://github.com/new
+2. Set repository name to JohnyBigode (exactly your username).
+3. Choose Public and create the repository.
+4. Upload README.md and banner.svg from this folder to the repository root.
+   Do not upload the ZIP or the containing github-profile folder.
+5. Commit the files, then visit https://github.com/JohnyBigode
+6. Use Customize your pins to select the public projects you want to feature.
+
+This changes your profile introduction, not GitHub's page theme.
+The banner has its own dark background; the rest follows the viewer's theme.
+No tokens, Actions, external image widgets or dependencies are required.
+
+The project descriptions are intentionally conservative. Add actual gameplay
+captures and your specific contributions as you polish each project README.
+CouchPlay is mentioned without linking its private source. No repository
+visibility settings have been changed. Nothing has been published by this draft.
+
+ANIMATED EDITION
+Replace banner.svg and README.md in your profile repository.
+The SVG uses CSS animation, with a reduced-motion fallback. No JavaScript.
+JavaScript is marked learning; remove it if you have not started using it.
