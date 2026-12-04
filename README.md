@@ -40,9 +40,12 @@ These repositories document coursework and practice alongside my larger projects
 
 ---
 
-### `> contributions`
+<details>
+<summary>🐍 Play the contribution snake</summary>
 
 <img src="https://raw.githubusercontent.com/JohnyBigode/JohnyBigode/snake-output/contribution-snake.svg" width="100%" alt="An amber snake eating my GitHub contribution graph" />
+
+</details>
 
 ### `> toolkit`
 
