@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">JohnyBigode — João Sousa</title>
+<desc id="desc">Warm charcoal and amber developer banner. Apps, games and experiments.</desc>
+<defs><radialGradient id="glow" cx="90%" cy="60%" r="85%"><stop stop-color="#49392a"/><stop offset="1" stop-color="#161b22"/></radialGradient></defs>
+<rect width="1200" height="340" rx="18" fill="#161b22"/>
+<rect x="1" y="1" width="1198" height="338" rx="18" fill="url(#glow)" stroke="#494037"/>
+<path d="M0 49H1200" stroke="#494037"/>
+<g fill="#e5a45a"><circle cx="28" cy="25" r="5"/><circle cx="47" cy="25" r="5" opacity=".55"/><circle cx="66" cy="25" r="5" opacity=".25"/></g>
+<g font-family="monospace"><text x="94" y="30" font-size="13" fill="#b7aca0">johnybigode / studio</text>
+<text x="56" y="102" font-size="16" fill="#8fae8b">&gt; hello, world_</text>
+<text x="53" y="172" font-size="59" font-weight="bold" fill="#e6ded3">JohnyBigode</text>
+<text x="57" y="211" font-size="21" fill="#e5a45a">João Sousa · Portugal</text>
+<text x="57" y="274" font-size="19" fill="#e6ded3">Apps, games &amp; experiments.</text>
+<text x="57" y="301" font-size="14" fill="#b7aca0">Built with curiosity, one project at a time.</text></g>
+<circle cx="1020" cy="181" r="84" fill="none" stroke="#e5a45a" stroke-opacity=".2"/>
+<path d="M1020 179C992 145 975 190 945 167C941 211 994 226 1020 196C1046 226 1099 211 1095 167C1065 190 1048 145 1020 179Z" fill="#e5a45a"/>
+<path d="M925 281H1115" stroke="#e5a45a" stroke-opacity=".3"/>
+</svg>

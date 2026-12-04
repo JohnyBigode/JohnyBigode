@@ -1,16 +1,54 @@
-## Hi there 👋
+<img src="./banner.svg" width="100%" alt="JohnyBigode — João Sousa. Apps, games and experiments. Built with curiosity, one project at a time." />
 
-<!--
-**JohnyBigode/JohnyBigode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `> whoami`
 
-Here are some ideas to get you started:
+I'm **João Sousa**, a mobile development student at **ISTEC Porto**, Portugal.
+I enjoy building apps and games, figuring out how things work, and turning ideas into something people can use. Currently exploring multiplayer systems and growing my web development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Browse my repositories](https://github.com/JohnyBigode?tab=repositories)** · **[Portfolio source](https://github.com/JohnyBigode/Portfolio)**
+
+---
+
+### `> currently_building`
+
+#### CouchPlay · In development
+
+One PC. Your phones. A room full of players.
+
+My final CTeSP project: a local multiplayer platform where smartphones become controllers for games hosted on a PC. I'm working through device connections, player sessions and the foundations of shared play.
+
+**Focus:** mobile interfaces · networking · game development  
+*Source code is currently private.*
+
+### `> projects`
+
+| Project | About | Explore |
+| :--- | :--- | :--- |
+| **Ball Game** | A Flutter game project developed during my studies. | [Source](https://github.com/JohnyBigode/Ball_Game_Final_Project) |
+| **Portfolio** | My web portfolio project. | [Source](https://github.com/JohnyBigode/Portfolio) |
+
+<details>
+<summary><strong>Learning lab — exercises and experiments</strong></summary>
+
+These repositories document coursework and practice alongside my larger projects.
+
+- [State Machine](https://github.com/JohnyBigode/State_Machine) — Godot coursework on states and character behaviour.
+- [Physics & Collisions](https://github.com/JohnyBigode/ISTEC_Physics_Collisions) — Godot physics and collision coursework.
+- [Git Lab](https://github.com/JohnyBigode/lab-git) — Git practice.
+
+</details>
+
+---
+
+### `> toolkit`
+
+**Apps:** Dart · Flutter  
+**Games:** Godot · GDScript  
+**Web foundations:** HTML · CSS  
+**Creative tools:** Aseprite · Photoshop
+
+### `> next_up`
+
+Connecting phones to a PC for CouchPlay, improving my programming foundations, and exploring full-stack development.
+
+<sub>Built with curiosity. Improved through practice.</sub>
