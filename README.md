@@ -18,7 +18,7 @@ One PC. Your phones. A room full of players.
 My final CTeSP project: a local multiplayer platform where smartphones become controllers for games hosted on a PC. I'm working through device connections, player sessions and the foundations of shared play.
 
 **Focus:** mobile interfaces · networking · game development  
-*Source code is currently private.*
+[Explore the CouchPlay source code](https://github.com/JohnyBigode/couchplay)
 
 ### `> projects`
 
